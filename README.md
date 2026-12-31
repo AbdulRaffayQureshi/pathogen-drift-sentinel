@@ -62,17 +62,17 @@ The guiding principle is the same one behind good drug-discovery pipelines: **a 
 The block below is rewritten automatically by the pipeline on every run. Do not edit it by hand.
 
 <!-- TELEMETRY_START -->
-* 🕒 **Last Automated Sync (UTC):** `2026-12-30 22:13:50 UTC`
-* 🗄️ **Cumulative DuckDB Parquet Snapshots:** `1020`
+* 🕒 **Last Automated Sync (UTC):** `2026-12-31 06:49:42 UTC`
+* 🗄️ **Cumulative DuckDB Parquet Snapshots:** `1024`
 * 🧬 **Macro Distribution Entropy ($H$):** `0.2721 bits`
-* 🧠 **Isolation Forest Anomaly Engine:** `NOMINAL` *(Min Decision Score: `0.0921`)*
+* 🧠 **Isolation Forest Anomaly Engine:** `NOMINAL` *(Min Decision Score: `0.0874`)*
 
 | 🎯 Surveillance Target | 🧬 NCBI Records | ⚡ 5h Velocity ($\Delta$) | 🧪 FASTA GC% | 🔢 3-mer Complexity ($H_3$) | 🛡️ Isolation Forest State |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `A_baumannii_Meropenem` | **373** | `+0` | `38.57%` | `5.8487 bits` | 🟢 NORMAL (`0.359`) |
-| `H5N1_Avian_Flu` | **233,633** | `+0` | `44.34%` | `5.8393 bits` | 🟢 NORMAL (`0.092`) |
-| `blaNDM_AMR_Gene` | **10,388** | `+0` | `61.93%` | `5.7214 bits` | 🟢 NORMAL (`0.359`) |
-| `SLC6A4_Variants` | **37** | `+0` | `50.47%` | `5.8743 bits` | 🟢 NORMAL (`0.359`) |
+| `A_baumannii_Meropenem` | **373** | `+0` | `38.57%` | `5.8487 bits` | 🟢 NORMAL (`0.346`) |
+| `SLC6A4_Variants` | **37** | `+0` | `50.47%` | `5.8743 bits` | 🟢 NORMAL (`0.346`) |
+| `H5N1_Avian_Flu` | **233,633** | `+0` | `44.34%` | `5.8393 bits` | 🟢 NORMAL (`0.087`) |
+| `blaNDM_AMR_Gene` | **10,388** | `+0` | `61.93%` | `5.7214 bits` | 🟢 NORMAL (`0.346`) |
 <!-- TELEMETRY_END -->
 
 ---
